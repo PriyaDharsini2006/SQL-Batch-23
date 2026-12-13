@@ -11,7 +11,7 @@ show databases;
 
 
 create table students (
-    roll_no int,
+    roll_no int not null,
     name varchar(50),
     age int
 );
